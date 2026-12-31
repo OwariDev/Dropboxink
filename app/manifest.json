@@ -1,0 +1,18 @@
+{
+  "api": "2.18",
+  "app_id": "dropboxink",
+  "author": "Romo y Yeudiel",
+  "description": "Cliente de Dropbox para la X4 Pro: autoriza una vez con QR y archivo de codigo, explorador nube/local con historial y ruta tocable, menus de filtro/orden, selector libre de carpeta destino y de sincronizacion (crear carpeta en nube y en Downloads/Public), copiar/mover/borrar con confirmacion, descarga directa EPUB/TXT/XTC/XTCH y apps .xtapp para actualizar; PDF/CBZ y demas no directos sombreados con trama, conversion gratuita PDF/CBZ a EPUB con CloudConvert (10 creditos/dia, clave propia por archivo, solo en el lector; bajar el original solo desde el menu ...), sincronizacion de un toque de la carpeta Dropboxink que pregunta antes de convertir PDF/CBZ, deja pendientes persistentes si no aceptas, falta la clave o se acaban los creditos y reanuda al sincronizar despues sin bajar originales ni repetir lo hecho, resumen con nombres, sin borrar nada, conflictos intactos. Bilingue ES/EN, tema claro/oscuro. / Dropbox client for the X4 Pro: approve once by QR and code file, cloud/local explorer with history and tappable path, filter/sort menus, free destination and sync folder picker (create folders in cloud and Downloads/Public), copy/move/delete with confirmation, direct EPUB/TXT/XTC/XTCH and .xtapp downloads to update; PDF/CBZ and other non-direct files shaded with a gray pattern, free PDF/CBZ to EPUB conversion via CloudConvert (10 credits/day, your key by file, stays on the reader; original download only from the ... menu), one-tap Dropboxink folder sync that asks before converting PDF/CBZ, keeps persistent pending items if you decline, the key is missing or credits run out, and resumes on a later sync without downloading originals or repeating finished work, summary with names, deletes nothing, conflicts untouched. Bilingual ES/EN, light/dark theme.",
+  "display": {
+    "orientation": "portrait"
+  },
+  "display_name": "Dropboxink",
+  "entry": "index.lua",
+  "permissions": [
+    "net"
+  ],
+  "requires": [
+    "pointer"
+  ],
+  "version": "0.5.9"
+}
