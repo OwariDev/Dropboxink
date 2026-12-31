@@ -1,0 +1,25 @@
+{
+  "format": 1,
+  "apps": [
+    {
+      "app_id": "dropboxink",
+      "name": "Dropboxink",
+      "version": "0.5.9",
+      "description": "Bilingual Dropbox client for X4 Pro: QR OAuth, cloud/local explorer, one-tap sync, copy/move/delete, .xtapp updates and optional PDF/CBZ to EPUB via your own CloudConvert key.",
+      "devices": [
+        "X4 Pro"
+      ],
+      "category": "tools",
+      "package": "https://github.com/OwariDev/Dropboxink/releases/latest/download/dropboxink.xtapp",
+      "icon": "publish/icon-512.png",
+      "screenshots": [
+        "publish/screenshots/02-login-es.png",
+        "publish/screenshots/36-encabezado-botones-es.png",
+        "publish/screenshots/56-pdf-cbz-sombreados-es.png",
+        "publish/screenshots/57-sync-pregunta-pendientes-es.png"
+      ],
+      "homepage": "https://github.com/OwariDev/Dropboxink",
+      "license": "MIT"
+    }
+  ]
+}
